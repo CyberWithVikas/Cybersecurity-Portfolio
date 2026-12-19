@@ -1,0 +1,33 @@
+# HTTP Traffic Analysis Using Wireshark
+
+## Project Overview
+This project demonstrates HTTP traffic analysis using Wireshark to understand how web clients and servers communicate over a network.
+
+## Objectives
+- Understand HTTP communication.
+- Analyze HTTP requests and responses.
+- Identify HTTP methods such as GET and POST.
+- Examine HTTP status codes.
+- Analyze request headers and response headers.
+- Understand potential security risks associated with unencrypted HTTP traffic.
+
+## Tools Used
+- Wireshark
+- HTTP
+- Parrot Security OS
+
+## Practical Analysis
+- Capturing HTTP network traffic.
+- Filtering HTTP packets.
+- Inspecting HTTP requests and responses.
+- Analyzing source and destination IP addresses.
+- Examining HTTP headers and status codes.
+
+## Screenshots
+Project screenshots are available in the `screenshots` directory.
+
+## Key Learning Outcomes
+Understanding web traffic communication and developing practical network traffic analysis skills.
+
+## Disclaimer
+This project was performed in an authorized lab environment for educational purposes only.
