@@ -1,0 +1,51 @@
+# ARP Packet Analysis Using Wireshark
+
+## Project Overview
+This project demonstrates the analysis of Address Resolution Protocol (ARP) traffic using Wireshark. It focuses on understanding how devices communicate within a local network and resolve IPv4 addresses into MAC addresses.
+
+## Objectives
+- Understand ARP protocol functionality.
+- Analyze ARP request and reply packets.
+- Identify source and destination MAC addresses.
+- Examine sender and target IP addresses.
+- Understand broadcast communication.
+- Recognize unusual ARP traffic patterns.
+
+## Tools Used
+- Wireshark
+- Parrot Security OS
+- Linux Terminal
+
+## Practical Implementation
+1. Capture network traffic using Wireshark.
+2. Apply the ARP display filter.
+3. Identify ARP request packets.
+4. Analyze ARP reply packets.
+5. Inspect Ethernet and ARP headers.
+6. Document observations and findings.
+
+## Wireshark Display Filter
+
+```text
+arp
+```
+
+Additional filters:
+
+```text
+arp.opcode == 1
+arp.opcode == 2
+```
+
+## Key Learning Outcomes
+- ARP packet analysis.
+- MAC address identification.
+- Network communication monitoring.
+- Layer 2 traffic investigation.
+- Basic network security analysis.
+
+## Screenshots
+Refer to the screenshots directory for practical evidence.
+
+## Disclaimer
+This project was conducted in an authorized lab environment for educational purposes only.
