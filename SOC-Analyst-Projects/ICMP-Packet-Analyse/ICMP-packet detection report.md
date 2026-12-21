@@ -27,12 +27,12 @@ The supplied PCAPNG file is the source of this investigation.
 | Indicator | Observation |
 |---|---|
 | Protocol | ICMP |
-| Suspected source IP | To be verified |
-| Destination IP | To be verified |
-| Total ICMP packets | To be verified |
+| Suspected source IP | 192.168.64.7 |
+| Destination IP | 192.168.64.8 |
+| Total ICMP packets | 21916 |
 | Echo Requests | To be verified |
 | Echo Replies | To be verified |
-| Attack confirmation | Pending packet analysis |
+| Attack confirmation | Suspected ICMP Flood (requires packet-level verification) |
 
 ## 4. Wireshark Investigation
 
