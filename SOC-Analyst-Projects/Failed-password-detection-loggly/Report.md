@@ -33,13 +33,13 @@ A `sessionAction: opened` event for `admin(uid=1000)` also appears in the result
 
 Query: `syslog.appName:"sshd-session"`
 
-![Loggly results showing an accepted SSH password for admin](images/01-sshd-session-accepted.png)
+![Loggly results showing an accepted SSH password for admin](Accept password.png)
 
 ### 2. Failed login
 
 Query: `Failed password`
 
-![Loggly results showing the failed SSH password and unix_chkpwd events](images/02-failed-password.png)
+![Loggly results showing the failed SSH password and unix_chkpwd events](Failed password.png)
 
 ## Findings
 
