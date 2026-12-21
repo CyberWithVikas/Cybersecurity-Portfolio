@@ -62,8 +62,3 @@ SOC-Analyst-Projects/Failed-password-detection-loggly/Failed password.png
 - Consider Fail2ban to block repeated failures.
 - Create a Loggly alert for repeated failures, for example 5 or more within 5 minutes. Tune the threshold to your environment.
 - Alert on a successful login that follows several failures from the same IP.
-
-## Limitations
-
-- This report is based on two screenshots, not a full log export, so other events may exist.
-- The contents of the Loggly notifications attached to the events were not visible.
