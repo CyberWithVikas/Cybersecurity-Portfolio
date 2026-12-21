@@ -109,30 +109,3 @@ This project demonstrates how Wireshark can be used to investigate ICMP traffic 
 The analysis focuses on ICMP packet types, source and destination addresses, traffic frequency, and packet distribution.
 
 Final attack confirmation requires verification of the actual packet statistics and traffic patterns in the supplied capture.
-
-**SOC Analyst Takeaway:** Monitoring ICMP traffic volume and identifying unusual Echo Request patterns can help detect potential ICMP Flood activity.
-
-## 10. Skills Demonstrated
-
-- Wireshark packet analysis
-- ICMP protocol analysis
-- TCP/IP networking fundamentals
-- DoS attack detection concepts
-- Network traffic monitoring
-- SOC investigation methodology
-- Security incident reporting
-
-## Repository Structure
-
-```text
-ICMP-Flood-Attack-Detection-Wireshark/
-│
-├── README.md
-└── screenshots/
-    ├── 01-icmp-traffic-overview.png
-    ├── 02-icmp-echo-requests.png
-    ├── 03-source-destination-analysis.png
-    └── 04-icmp-traffic-graph.png
-```
-
-**Note:** Do not publish the original PCAPNG if it contains private IP information, sensitive traffic, or other confidential data. Use sanitised screenshots for public evidence.
