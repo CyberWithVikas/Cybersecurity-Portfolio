@@ -116,25 +116,3 @@ The packet capture provides evidence of repeated FTP authentication attempts fro
 A total of 1,312 authentication attempts were identified. The server returned 1,311 failed-login responses (`530`) and one successful-login response (`230`).
 
 The activity is consistent with an FTP brute-force attack, and the accepted login requires further investigation. The use of unencrypted FTP also exposes authentication data to potential interception.
-
-**SOC Analyst Takeaway:** Repeated authentication failures followed by a successful login should be investigated as a high-priority security event.
-
----
-
-## Repository Safety Note
-
-This report is based on the supplied PCAPNG file. Before publishing evidence publicly:
-
-- Do not upload an unredacted capture containing credentials, session data, or sensitive internal information.
-- Use sanitised screenshots that do not reveal passwords or private information.
-- Keep the original capture in a private, access-controlled location.
-- Clearly label this as a lab investigation if the traffic was generated in a controlled environment.
-
-## Skills Demonstrated
-
-- Wireshark packet analysis
-- FTP protocol analysis
-- TCP traffic inspection
-- Authentication failure and success identification
-- Brute-force activity detection
-- Basic SOC investigation and incident reporting
